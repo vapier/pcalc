@@ -26,6 +26,7 @@ extern void init( void) ;
 
 extern  long double Log(long double x);
 extern  long double Log10(long double x);
+extern  long double Log2(long double x);
 extern  long double Exp(long double x);
 extern  long double Pow(long double x, long double y);
 extern  long double integer(long double x);

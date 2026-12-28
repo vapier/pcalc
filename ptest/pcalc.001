@@ -32,6 +32,7 @@ log(E)
 echo "LOG:"
 log(10)
 log10(E)
+log2(8)
 
 one = log(10) * log10(E)
 one

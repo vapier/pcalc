@@ -8,9 +8,30 @@ echo "Exponential:"
 4^2
 a^2 + b^2
 
-echo "Sinus:"
+echo "Sine:"
+sin 0
 sin 1
 sin( PI/2 )
+echo "Cosine:"
+cos 0
+cos 1
+cos( PI/2 )
+echo "Tangent:"
+tan 0
+tan 1
+tan( PI/2 )
+echo "ArcSine:"
+asin 0
+asin 1
+//asin( PI/2 )
+echo "ArcCosine:"
+acos 0
+acos 1
+//acos( PI/2 )
+echo "ArcTangent:"
+atan 0
+atan 1
+atan( PI/2 )
 
 echo "PI:"
 PI

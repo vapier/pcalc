@@ -20,6 +20,7 @@ Log 'E'
 LOG:
  2.302585092994046 0x2 0y10
  0.4342944819032518 0x0 0y0
+ 3 0x3 0y11
 dnl The floating point operations produce a number that is very close to 1.
 dnl Many implementations (e.g. x86) yield a fp number slightly larger than 1
 dnl which truncates to an int 1.  But some (e.g. aarch64) yield a fp number
