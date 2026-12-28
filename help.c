@@ -28,7 +28,8 @@ void    basehelp(void)
 
         printf("\
 Functions:\n\
-    SIN   COS   ATAN   LOG    LOG10   EXP   SQRT   INT   ABS\n\
+    SIN   COS   TAN    ASIN   ACOS    ATAN\n\
+    LOG   LOG10 LOG2   EXP    SQRT    INT    ABS\n\
     F2C   C2F   IN2MM  MM2IN  PO2KG   KG2PO\n\
 \n\
 Operators:\n\
@@ -50,9 +51,11 @@ void    funchelp(void)
         printf("\
 Functions: (case insensitive)\n\
 \n\
-    SIN         math sinus              COS        math cos   \n\
-    ATAN        math atan               LOG        math log   \n\
-    LOG10       math log10              EXP        math exp   \n\
+    SIN         math sinus              ASIN       math asin  \n\
+    COS         math cos                ACOS       math acos  \n\
+    TAN         math tan                ATAN       math atan  \n\
+    LOG         math log                LOG10      math log10 \n\
+    LOG2        math log2               EXP        math exp   \n\
     SQRT        math sqrt               INT        math int   \n\
     ABS         math abs                                      \n\
 \n\

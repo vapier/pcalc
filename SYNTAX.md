@@ -20,9 +20,13 @@
 
     sin             mathematical sinus
     cos             mathematical cos
+    tan             mathematical tan
+    asin            mathematical asin
+    acos            mathematical acos
     atan            mathematical atan
     log             mathematical log
     log10           mathematical log10
+    log2            mathematical log2
     exp             mathematical exp
     sqrt            mathematical sqrt
     int             mathematical int

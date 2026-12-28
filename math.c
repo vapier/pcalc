@@ -32,6 +32,11 @@ long double Log10(long double x)
    return errcheck(log10l(x), "log10");
 }
 
+long double Log2(long double x)
+{
+   return errcheck(log2l(x), "log2");
+}
+
 long double Exp(long double x)
 {
    return errcheck(expl(x), "exp");
